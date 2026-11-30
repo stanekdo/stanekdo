@@ -1,65 +1,65 @@
 {
   "scope": "Public and private activity accessible to the profile owner's token",
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "created": "2016-06-28",
   "stats": {
-    "followers": 13,
-    "prs": 1040,
-    "issues": 77,
-    "contributed_to": 84,
+    "followers": 14,
+    "prs": 1095,
+    "issues": 78,
+    "contributed_to": 83,
     "stars": 1,
     "repositories": 88,
-    "commits": 6155,
+    "commits": 6270,
     "reviews": 0
   },
   "streak": {
-    "total": 7364,
+    "total": 7535,
     "current": {
-      "weeks": 65,
+      "weeks": 66,
       "start": "2025-08-31",
-      "end": "2026-11-23"
+      "end": "2026-11-30"
     }
   },
   "language_count": 33,
   "languages": [
     {
       "name": "Python",
-      "percentage": 23.059722,
+      "percentage": 23.010101,
       "color": "#3572A5"
     },
     {
       "name": "Jupyter Notebook",
-      "percentage": 15.261055,
+      "percentage": 15.213236,
       "color": "#DA5B0B"
     },
     {
       "name": "HTML",
-      "percentage": 12.758493,
+      "percentage": 12.716582,
       "color": "#e34c26"
     },
     {
       "name": "JavaScript",
-      "percentage": 12.644661,
+      "percentage": 12.659332,
       "color": "#f1e05a"
     },
     {
       "name": "TypeScript",
-      "percentage": 11.740005,
+      "percentage": 11.703416,
       "color": "#3178c6"
     },
     {
       "name": "TeX",
-      "percentage": 10.248666,
+      "percentage": 10.216553,
       "color": "#3D6117"
     },
     {
       "name": "Rust",
-      "percentage": 7.319445,
+      "percentage": 7.534659,
       "color": "#dea584"
     },
     {
       "name": "Go",
-      "percentage": 6.967954,
+      "percentage": 6.94612,
       "color": "#00ADD8"
     }
   ]
